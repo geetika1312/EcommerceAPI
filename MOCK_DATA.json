@@ -1,0 +1,112 @@
+{
+  "status": "200",
+  "message": "Users fetched successfully",
+  "shopData": {
+    "shopId": "SHP1001",
+    "shopName": "GTPO Mart",
+    "shopAddress": "Bengaluru, India",
+    "shopLogo": "https://cdn-icons-png.flaticon.com/512/3081/3081648.png",
+    "isActive": true
+  },
+  "users": [
+    {
+      "id": "1",
+      "loginSource": "google",
+      "sid": "google_928371",
+      "name": "Aarav Singh",
+      "email": "aarav.singh@gmail.com",
+      "profileImage": "https://i.pinimg.com/236x/dd/aa/90/pic01.jpg",
+      "currentDateTime": "Mon Jan 27, 2025 10:41 AM",
+      "fcmToken": "fcm_91af12873648392",
+      "token": "usr_1_32bb81ae990d21.939393",
+      "phone": "+91 9123456780"
+    },
+    {
+      "id": "2",
+      "loginSource": "email",
+      "sid": null,
+      "name": "Meera Nair",
+      "email": "meera.nair@mail.com",
+      "profileImage": "https://i.pinimg.com/236x/ab/3c/11/pic02.jpg",
+      "currentDateTime": "Mon Jan 27, 2025 10:42 AM",
+      "fcmToken": "fcm_34bc28a9234933",
+      "token": "usr_2_44af81bd339d21.128345",
+      "phone": "+91 9812345678"
+    },
+    {
+      "id": "3",
+      "loginSource": "apple",
+      "sid": "apple_993822",
+      "name": "Rahul Verma",
+      "email": "rahulv@icloud.com",
+      "profileImage": "https://i.pinimg.com/236x/cd/22/ee/pic03.jpg",
+      "currentDateTime": "Mon Jan 27, 2025 10:43 AM",
+      "fcmToken": "fcm_82ac3298293811",
+      "token": "usr_3_12cb99ac339d20.554742",
+      "phone": null
+    },
+    {
+      "id": "4",
+      "loginSource": "google",
+      "sid": "google_333555",
+      "name": "Sneha Rao",
+      "email": "sneha.rao@gmail.com",
+      "profileImage": "https://i.pinimg.com/236x/ef/77/b1/pic04.jpg",
+      "currentDateTime": "Mon Jan 27, 2025 10:44 AM",
+      "fcmToken": "fcm_28bc197ae29129",
+      "token": "usr_4_92db71ce129d99.841234",
+      "phone": "+91 9090909090"
+    },
+    {
+      "id": "5",
+      "loginSource": "email",
+      "sid": null,
+      "name": "Dev Mishra",
+      "email": "dev.mishra@gmail.com",
+      "profileImage": "https://i.pinimg.com/236x/aa/66/22/pic05.jpg",
+      "currentDateTime": "Mon Jan 27, 2025 10:45 AM",
+      "fcmToken": "fcm_45cc293aa93822",
+      "token": "usr_5_83ee67aa128e11.443322",
+      "phone": null
+    },
+    {
+      "loginSource": "google",
+      "sid": "user_111222",
+      "name": "geetika",
+      "email": "geetikab03@gmail.com",
+      "profileImage": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.com%2Ffree-photos-vectors%2Fwoman-profile&psig=AOvVaw1pBhP85Fs70XYs9GcG_rQT&ust=1764155802548000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJDiidKWjZEDFQAAAAAdAAAAABAE",
+      "fcmToken": "fcm_110220",
+      "id": "6"
+    },
+    {
+      "id": "7"
+    },
+    {
+      "id": "8"
+    },
+    {
+      "id": "9"
+    },
+    {
+      "loginSource": "google",
+      "sid": "user_111222",
+      "name": "geetika",
+      "email": "geetikab03@gmail.com",
+      "profileImage": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.com%2Ffree-photos-vectors%2Fwoman-profile&psig=AOvVaw1pBhP85Fs70XYs9GcG_rQT&ust=1764155802548000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJDiidKWjZEDFQAAAAAdAAAAABAE",
+      "fcmToken": "fcm_110220",
+      "id": "10"
+    },
+    {
+      "id": "11"
+    },
+    {
+      "id": "12"
+    },
+    {
+      "id": "13"
+    },
+    {
+      "id": "14"
+    }
+  ]
+}
